@@ -9,4 +9,6 @@
         <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Website</a> ·
         <a href="https://x.com/hasisandalways">X/Twitter</a>
 	</div>
+	<br>
+	<br>
 </div>
