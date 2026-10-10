@@ -4,10 +4,9 @@
 	<h3>👾</h3>
 	<p><strong>whatithasisandalwayswillbe</strong></p>
     <br>
-	<p>Building terminal-based open-source tools and applications.</p>
+	<p>Building a variety of open-source tools and applications.</p>
 	<div id="links">
-        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Website</a> ·
-        <a href="https://x.com/hasisandalways">X/Twitter</a>
+        <a href="https://wihiaawb.com">Website</a>
 	</div>
 	<br>
 	<br>
